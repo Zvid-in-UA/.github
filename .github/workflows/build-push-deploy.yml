@@ -35,6 +35,9 @@ on:
       deploy-hooks:
         description: The deploy webhook URLs, one per line, called in order.
         required: true
+      build-secrets:
+        description: Build secrets, one `id=value` per line, which the Dockerfile mounts and the image never holds.
+        required: false
 
 jobs:
   build-push-deploy:
@@ -92,6 +95,7 @@ jobs:
           tags: ${{ env.IMAGE }}:latest
           labels: ${{ steps.meta.outputs.labels }}
           build-args: ${{ inputs.build-args }}
+          secrets: ${{ secrets.build-secrets }}
           # One repo can build several images, and each needs its own cache.
           cache-from: type=gha,scope=${{ inputs.image }}
           cache-to: type=gha,scope=${{ inputs.image }},mode=max
