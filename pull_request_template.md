@@ -2,7 +2,7 @@
 Fill every section; write "None" if empty, never delete a heading.
 Bullets only, one line each. No account of how the work went, no review rounds,
 no rejected alternatives, nothing the issue already says.
-Title: `#<issue> - <type>: <what changed>`.
+Title: `<type>[!]: <what changed> (#<issue>)`, the changelog line once squash-merged.
 -->
 
 Closes #
