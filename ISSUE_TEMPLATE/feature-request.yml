@@ -1,12 +1,12 @@
-name: Feature request · Запропонувати можливість
-description: Something Zvid could do that it doesn't yet. · Те, чого Звід ще не вміє.
+name: Feature request · Запропонувати ідею
+description: Something Zvid could do that it doesn't yet. · Що варто додати чи змінити у Зводі.
 labels: [enhancement]
 body:
   - type: textarea
     id: what
     attributes:
-      label: What would you like? · Чого б ви хотіли?
-      description: What Zvid should do. · Що має робити Звід.
+      label: What would you like? · Що ви пропонуєте?
+      description: What Zvid should do. · Що саме має з'явитися або змінитися.
     validations:
       required: true
   - type: textarea

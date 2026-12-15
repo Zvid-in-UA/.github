@@ -18,7 +18,7 @@ body:
     id: steps
     attributes:
       label: How to see it · Як це відтворити
-      description: The steps that lead to it, one per line. · Кроки, що до цього ведуть, по одному в рядку.
+      description: The steps that lead to it, one per line. · Що ви робили перед цим, крок за кроком.
   - type: input
     id: device
     attributes:
