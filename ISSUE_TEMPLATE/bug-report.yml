@@ -1,0 +1,26 @@
+name: Bug report · Повідомити про помилку
+description: Something on zvid.in.ua is wrong or broken. · Щось на zvid.in.ua працює неправильно.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong? · Що не так?
+      description: What you see, and what you expected to see instead. · Що ви бачите і що очікували побачити натомість.
+    validations:
+      required: true
+  - type: input
+    id: address
+    attributes:
+      label: Page address · Адреса сторінки
+      placeholder: https://zvid.in.ua/documents/...
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to see it · Як це відтворити
+      description: The steps that lead to it, one per line. · Що ви робили перед цим, крок за кроком.
+  - type: input
+    id: device
+    attributes:
+      label: Browser and device · Браузер і пристрій
+      placeholder: Chrome 140, Android

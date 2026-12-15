@@ -13,8 +13,8 @@ year and classification heading.
 
 Source of the texts: the Verkhovna Rada of Ukraine, under CC BY 4.0.
 
-This repository holds the organisation's issue and pull request templates and its
-[security policy](SECURITY.md).
+Found a bug, or missing something? [Open an issue](https://github.com/Zvid-in-UA/.github/issues/new/choose).
+To report a vulnerability, follow the [security policy](SECURITY.md) instead.
 
 # Звід
 
@@ -31,5 +31,5 @@ This repository holds the organisation's issue and pull request templates and it
 
 Джерело текстів: Верховна Рада України, за ліцензією CC BY 4.0.
 
-Цей репозиторій містить шаблони issue та pull request організації і її
-[політику безпеки](SECURITY.md).
+Знайшли помилку чи чогось бракує? [Відкрийте issue](https://github.com/Zvid-in-UA/.github/issues/new/choose).
+Про вразливість повідомляйте натомість за [політикою безпеки](SECURITY.md).
