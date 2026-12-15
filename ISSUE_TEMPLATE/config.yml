@@ -1,8 +1,5 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Report a vulnerability
+  - name: Report a vulnerability · Повідомити про вразливість
     url: https://github.com/Zvid-in-UA/.github/security/advisories/new
-    about: Report it privately here, never in a public issue.
-  - name: Add an idea
-    url: https://github.com/orgs/Zvid-in-UA/projects/3
-    about: An idea that is not ready to be built goes on the Backlog board as a draft.
+    about: Report it privately here, never in a public issue. · Повідомте приватно тут, ніколи не в публічному issue.
